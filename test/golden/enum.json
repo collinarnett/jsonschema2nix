@@ -1,0 +1,1 @@
+{"type":"object","properties":{"level":{"type":"string","enum":["low","medium","high"],"description":"Effort level"}}}

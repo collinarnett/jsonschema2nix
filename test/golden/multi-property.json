@@ -1,0 +1,1 @@
+{"type":"object","properties":{"model":{"type":"string"},"enabled":{"type":"boolean"},"level":{"type":"string","enum":["low","high"]},"tags":{"type":"array","items":{"type":"string"}}}}

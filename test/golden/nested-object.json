@@ -1,0 +1,1 @@
+{"type":"object","properties":{"settings":{"type":"object","properties":{"verbose":{"type":"boolean"},"timeout":{"type":"integer"}},"description":"Nested settings"}}}

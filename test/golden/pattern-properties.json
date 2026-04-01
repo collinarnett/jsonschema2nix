@@ -1,0 +1,1 @@
+{"type":"object","properties":{"vars":{"type":"object","patternProperties":{"^[A-Z_]+$":{"type":"string"}},"description":"Pattern props"}}}
