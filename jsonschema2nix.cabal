@@ -1,0 +1,65 @@
+cabal-version: 2.4
+name:          jsonschema2nix
+version:       0.1.0.0
+synopsis:      Convert JSON Schema to Nix module options
+license:       MIT
+build-type:    Simple
+
+executable jsonschema2nix
+  main-is:          Main.hs
+  hs-source-dirs:   app
+  default-language: GHC2021
+  default-extensions:
+    LambdaCase
+    OverloadedStrings
+  build-depends:
+      base >= 4.17 && < 5
+    , containers
+    , jsonschema2nix
+    , bytestring
+    , optparse-applicative
+    , text
+  ghc-options: -Wall
+
+library
+  exposed-modules:
+    Lib
+    JsonSchema.Types
+    JsonSchema.Resolve
+    Nix.Types
+    Nix.Transform
+    Nix.Render
+  hs-source-dirs:   src
+  default-language: GHC2021
+  default-extensions:
+    LambdaCase
+    OverloadedStrings
+  build-depends:
+      base >= 4.17 && < 5
+    , aeson
+    , bytestring
+    , containers
+    , hnix
+    , optparse-applicative
+    , prettyprinter
+    , text
+  ghc-options: -Wall
+
+test-suite jsonschema2nix-test
+  type:             exitcode-stdio-1.0
+  main-is:          Main.hs
+  hs-source-dirs:   test
+  default-language: GHC2021
+  default-extensions:
+    LambdaCase
+    OverloadedStrings
+  build-depends:
+      base >= 4.17 && < 5
+    , bytestring
+    , containers
+    , filepath
+    , jsonschema2nix
+    , tasty
+    , tasty-silver
+    , text
+  ghc-options: -Wall
