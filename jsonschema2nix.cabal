@@ -40,7 +40,6 @@ library
     , bytestring
     , containers
     , hnix
-    , optparse-applicative
     , prettyprinter
     , text
   ghc-options: -Wall

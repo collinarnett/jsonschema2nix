@@ -10,7 +10,7 @@
 
 set -euo pipefail
 
-SCHEMA="test/claude-code-settings.json"
+SCHEMA="test/golden/claude-code.json"
 OPTIONS="test/generated-for-test.nix"
 PASS=0
 FAIL=0

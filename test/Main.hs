@@ -4,9 +4,7 @@ import qualified Data.ByteString as BS
 import Data.List (sort)
 import qualified Data.Set as Set
 import Data.Text (Text)
-import qualified Data.Text as T
-import qualified Data.Text.Encoding as TE
-import System.FilePath (dropExtension, takeBaseName, (</>))
+import System.FilePath (dropExtension, takeBaseName)
 import Test.Tasty
 import Test.Tasty.Silver
 
